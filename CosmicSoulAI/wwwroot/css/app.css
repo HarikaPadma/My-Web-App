@@ -58,3 +58,67 @@ h1,h2,h3,h4,h5,h6 {
     background: linear-gradient(180deg, rgba(161,140,255,.26), rgba(91,199,255,.22));
     color: #ffffff;
 }
+/* ====== Layout Grid ====== */
+.app-shell {
+display: grid;
+grid-template-columns: 280px 1fr; /* sidebar + main */
+grid-template-rows: 100vh; /* full viewport height */
+gap: 22px; /* breathing space */
+padding: 22px; /* outer margin */
+}
+
+/* make sidebar collapse gracefully on small screens */
+@media (max-width: 920px) {
+.app-shell {
+grid-template-columns: 86px 1fr;
+}
+}
+
+.sidebar {
+padding: 18px;
+display: flex;
+flex-direction: column;
+gap: 14px;
+}
+
+.content {
+padding: 18px;
+display: flex;
+flex-direction: column;
+gap: 18px;
+}
+
+/* navigation link styles */
+.nav {
+display: flex;
+flex-direction: column;
+gap: 8px;
+margin-top: 6px;
+}
+
+.nav__item {
+display: flex;
+align-items: center;
+gap: 12px;
+padding: 12px 14px;
+border-radius: 14px;
+transition: background .2s ease, transform .09s ease, box-shadow .18s ease;
+opacity: .95;
+}
+
+.nav__item:hover {
+transform: translateX(2px);
+}
+
+.nav__item.active {
+background: linear-gradient(180deg, rgba(161,140,255,.16), rgba(91,199,255,.14));
+box-shadow:
+inset 0 0 0 1px rgba(255,255,255,.05),
+0 0 22px rgba(161,140,255,.18);
+}
+
+.nav a {
+text-decoration: none;
+color: var(--text-1);
+}
+

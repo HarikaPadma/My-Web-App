@@ -1,0 +1,96 @@
+###############################
+# CosmicSoul.AI .gitignore
+# For Blazor WebAssembly + ASP.NET Core + Visual Studio Code
+###############################
+
+# Build & publish artifacts
+bin/
+obj/
+out/
+publish/
+*.exe
+*.dll
+*.app
+*.pdb
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.vscode/settings.json
+
+# Visual Studio / VSCode
+.vscode/
+.idea/
+*.sln.iml
+
+# Logs
+*.log
+logs/
+*.tlog
+
+# Temporary & cache files
+*.tmp
+*.temp
+*.bak
+*.cache
+*.swp
+*.DS_Store
+Thumbs.db
+node_modules/
+bower_components/
+
+# ASP.NET generated files
+wwwroot/dist/
+wwwroot/node_modules/
+wwwroot/lib/
+
+# Environment & secrets
+.env
+*.env
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json.user
+
+# Publish outputs
+/bin/
+/obj/
+/AppPackages/
+/BundleArtifacts/
+/_UpgradeReport_Files/
+/UpgradeLog*.XML
+/.vs/
+/.vsconfig
+/.ionide/
+
+# Azure + OpenAI keys & credentials
+**/local.settings.json
+**/secrets.json
+**/azure.keyvault.json
+
+# JetBrains Rider / Resharper
+.idea/
+*.sln.iml
+_ReSharper.Caches/
+
+# Coverage & test reports
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Misc
+*.db
+*.sql
+*.sqlite
+*.sqlite3
+*.tgz
+*.zip
+*.tar
+*.gz
+
+# Mac & Windows system files
+.DS_Store
+Thumbs.db
