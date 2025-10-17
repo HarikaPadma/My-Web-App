@@ -1,17 +1,50 @@
 ﻿@inherits LayoutComponentBase
-<PageTitle>CosmicSoulAI</PageTitle>
-<div style = "display: flex; height: 100vh; width:100%; background:radial-gradient(circle at 30% 30%, #e0eafc, #cfdef3);">
 
-<!--sidebar-->
-<div style="width: 220px; background: linear-gradient(180deg, #4b0082, #6a0dad); color: white; padding:20px;">
-<h3>CosmicSoulAI</h3>
-<NavLink href=""Home></NavLink><br />
-<NavLink href="aichat">AI Chat Orbit</NavLink>
-</div>
-
-<!--main content-->
-<main style="flex: 1; padding: 40px; color:#333;">
+<div class="app-shell">
+  <main class="neo-surface content">
     @Body
-    <button class="neo-button neo-button--primary">Test Glow</button>
-</main>
+  </main>
 </div>
+
+
+@* <!-- Brand Section -->
+<div style="display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;">
+<div style="
+width:36px;height:36px;border-radius:50%;
+background: radial-gradient(circle at 30% 30%, var(--accent-1), var(--accent-2));
+box-shadow: 0 0 22px rgba(161,140,255,.45),
+inset 0 0 12px rgba(255,255,255,.15);
+"></div>
+
+<div>
+<div style="font-weight:600">CosmicSoul.AI</div>
+<div style="color:var(--text-2);font-size:.9rem;">mind • art • intelligence</div>
+</div>
+</div>
+
+<!-- Navigation -->
+<nav class="nav">
+<NavLink href="" class="nav__item" ActiveClass="active" Match="NavLinkMatch.All">
+<span>🏠</span><span>Home</span>
+</NavLink>
+
+<NavLink href ="Journey" class="nav__item" ActiveClass="active">
+  <span></span><span>Journey</span> 
+</NavLink>
+
+<NavLink href="ai-chat-orbit" class="nav__item" ActiveClass="active">
+<span>🪐</span><span>AI Chat Orbit</span>
+</NavLink>
+<!-- later: Projects, Gallery -->
+</nav>
+
+<!-- Footer/Version -->
+<div style="flex:1"></div>
+<div style="color:var(--text-2);font-size:.85rem;padding:10px 12px;">v0.2 • .NET 8 WASM</div>
+</aside>
+
+<!-- Main Content -->
+<main class="neo-surface content">
+@Body
+</main>
+</div> *@

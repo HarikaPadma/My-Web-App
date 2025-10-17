@@ -1,0 +1,41 @@
+@page "/journey"
+@inject HttpClient Http
+
+<div class ="tracking-in-expand">
+   My Journey
+</div>
+
+@if(journeyData == null)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <div class="journey-container">
+        @foreach (var item in journeyData)
+        {
+            <div class="journey-card">
+                <img src="@item.ImageUrl" alt="@item.Title" class="journey-image" />
+                <div class="journey-content">
+                   <h3>@item.Title (@item.Year)</h3>
+                   <p>@item.Description</p>
+                </div>
+            </div>
+        }
+    </div>
+}
+@code{
+    private List<SharedModels.JourneyModel>? journeyData;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            journeyData = await Http.GetFromJsonAsync<List<SharedModels.JourneyModel>>("/api/journey");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error fetching journey data: {ex.Message}");
+        }
+    }
+}

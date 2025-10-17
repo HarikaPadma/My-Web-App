@@ -1,0 +1,27 @@
+@inject NavigationManager Nav
+
+<div class = "nav-card neo-surface" @onclick ="() => Nav.NavigateTo(Link)">
+  <img src="@ImageUrl" alt="@Title" class = "nav-card-image"/>
+  <div class = "nav-card-overlay">
+    <h3>@Title</h3>
+  </div>
+
+</div>
+
+@code{
+
+  private bool IsExpanded;
+  [Parameter]
+  public string Title {get; set;} = string.Empty;
+
+  [Parameter]
+  public string Description {get; set;} = string.Empty;
+
+  [Parameter]
+  public string ImageUrl {get; set;} = string.Empty;
+
+  [Parameter]
+  public string Link {get; set;} = string.Empty;
+  private void ExpandCard() => IsExpanded = true;
+  private void CloseCard() => IsExpanded = false;
+}
